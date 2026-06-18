@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO & Meta Tags -->
+  <title>AETHER CLINIC | 極上のオーダーメイド整体・根本改善サロン</title>
+  <meta name="description" content="完全個室の贅沢空間で、国家資格保持者による極上のオーダーメイド施術を提供する「AETHER CLINIC（エーテルクリニック）」。肩こり、腰痛、姿勢改善など、お身体の根本改善を目指します。">
+  <meta name="keywords" content="整体, 骨盤矯正, 肩こり, 腰痛, 表参道, 外苑前, プライベートサロン, 根本改善, AETHER CLINIC">
+  
+  <!-- OGP Tags for SNS -->
+  <meta property="og:title" content="AETHER CLINIC | 極上のオーダーメイド整体・根本改善サロン">
+  <meta property="og:description" content="完全個室の贅沢空間で、国家資格保持者による極上のオーダーメイド施術を提供する「AETHER CLINIC（エーテルクリニック）」。お身体の根本改善を目指します。">
+  <meta property="og:image" content="images/hero.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aether-clinic.com/">
+  <meta property="og:site_name" content="AETHER CLINIC">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- LocalBusiness Structured Data (JSON-LD) for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "AETHER CLINIC (エーテルクリニック)",
+    "image": [
+      "images/hero.png",
+      "images/salon.png",
+      "images/treatment.png"
+    ],
+    "description": "完全個室の贅沢空間で、国家資格保持者による極上のオーダーメイド施術を提供する根本改善整体サロン。",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "南青山3丁目1-1 南青山プレミアムビル 2F",
+      "addressLocality": "港区",
+      "addressRegion": "東京都",
+      "postalCode": "107-0062",
+      "addressCountry": "JP"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 35.668694,
+      "longitude": 139.715371
+    },
+    "telephone": "+81-3-0000-0000",
+    "url": "https://aether-clinic.com/",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "10:00",
+        "closes": "21:00"
+      }
+    ],
+    "priceRange": "¥10,000 - ¥24,000"
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+     LINE Floating Button (LINE予約追従ボタン)
+     ========================================== -->
+  <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="floating-line" aria-label="LINEで予約・相談する">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M24 10.304c0-5.369-5.383-9.738-12-9.738s-12 4.369-12 9.738c0 4.814 4.269 8.846 10.036 9.564.39.084.922.258 1.057.592.12.303.079.778.038 1.082l-.168 1.016c-.05.303-.245 1.187 1.053.648 1.299-.539 7.007-4.127 9.563-7.066 1.948-2.16 3.421-4.707 3.421-7.136z"/>
+    </svg>
+    <span>LINEで予約・相談</span>
+  </a>
+
+  <!-- ==========================================
+     Header
+     ========================================== -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">
+        <a href="#">AETHER <span>CLINIC</span></a>
+      </div>
+      
+      <!-- Checkbox to control mobile menu -->
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">
+        <span class="nav-icon"></span>
+      </label>
+
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#hero" class="nav-link">Top</a></li>
+          <li><a href="#concept" class="nav-link">Concept</a></li>
+          <li><a href="#profile" class="nav-link">Profile</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#testimonials" class="nav-link">Voice</a></li>
+          <li><a href="#prices" class="nav-link">Prices</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#access" class="nav-link">Access</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="header-cta">
+        <span>WEB予約・お問い合わせ</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+       Hero Section
+       ========================================== -->
+    <section id="hero" class="hero">
+      <div class="hero-bg">
+        <img src="images/hero.png" alt="AETHER CLINIC 高級感のあるリラックス施術室">
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-subtitle">Bespoke Body Tuning</p>
+          <h2 class="hero-title">
+            心と身体を調律する、<br>
+            極上のオーダーメイド整体
+            <span>完全個室のプライベート空間で、至高の根本改善を。</span>
+          </h2>
+          <div class="hero-actions">
+            <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="btn btn-solid btn-line" style="margin-right: 1rem;">
+              <span style="display:inline-flex; align-items:center; gap:0.5rem;">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738s-12 4.369-12 9.738c0 4.814 4.269 8.846 10.036 9.564.39.084.922.258 1.057.592.12.303.079.778.038 1.082l-.168 1.016c-.05.303-.245 1.187 1.053.648 1.299-.539 7.007-4.127 9.563-7.066 1.948-2.16 3.421-4.707 3.421-7.136z"/></svg>
+                LINEで簡単予約・相談
+              </span>
+            </a>
+            <a href="#contact" class="btn">WEB予約フォーム</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       Concept Section
+       ========================================== -->
+    <section id="concept" class="concept">
+      <div class="container">
+        <div class="section-title">
+          <span class="en">Our Concept</span>
+          <h2 class="jp">当院のこだわり</h2>
+        </div>
+        
+        <div class="concept-grid">
+          <div class="concept-image">
+            <img src="images/salon.png" alt="AETHER CLINIC 洗練された大理石のフロントエントランス">
+          </div>
+          <div class="concept-text">
+            <h3>五感を満たす贅沢な空間で、<br>本来の輝きを取り戻す</h3>
+            <p>
+              AETHER CLINIC（エーテルクリニック）では、単なる一時的なマッサージではなく、痛みの根本原因にアプローチする高品質な施術を提供しています。<br><br>
+              喧騒から離れたシックで洗練されたプライベート空間の中、国家資格を保持する一流のセラピストがお客様お一人おひとりの身体のゆがみを丁寧に分析し、最適なアプローチを組み立てます。
+            </p>
+            
+            <div class="concept-features">
+              <div class="feature-item">
+                <div class="feature-number">01</div>
+                <div class="feature-desc">
+                  <h4>完全個室のプレミアム空間</h4>
+                  <p>他のお客様を気にすることなく、静寂の中で心からリラックスしていただけます。</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-number">02</div>
+                <div class="feature-desc">
+                  <h4>国家資格保持者による高度な施術</h4>
+                  <p>解剖学に基づいた安全で効果的な手技により、骨盤や骨格のゆがみを整えます。</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-number">03</div>
+                <div class="feature-desc">
+                  <h4>完全オーダーメイドの施術設計</h4>
+                  <p>その日の体調や日頃のライフスタイルに合わせた最適なプランを毎回ご提案します。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       Profile Section
+       ========================================== -->
+    <section id="profile" class="profile">
+      <div class="container">
+        <div class="section-title">
+          <span class="en">Profile</span>
+          <h2 class="jp">施術者プロフィール</h2>
+        </div>
+
+        <div class="profile-grid">
+          <div class="profile-image-container">
+            <img src="images/therapist.png" alt="AETHER CLINIC 院長 田中 健二。笑顔で施術用白衣を着用">
+          </div>
+          <div class="profile-content">
+            <p class="profile-title-sub">AETHER CLINIC 代表 / 整体師</p>
+            <h3>田中 健二 <span>Kenji Tanaka</span></h3>
+
+            <div class="profile-stats">
+              <div class="stat-item">
+                <span class="stat-label">施術歴</span>
+                <span class="stat-value">15<span class="stat-unit">年</span></span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">総施術実績</span>
+                <span class="stat-value">20,000<span class="stat-unit">回以上</span></span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">国家資格</span>
+                <span class="stat-value">保持<span class="stat-unit">（柔道整復師）</span></span>
+              </div>
+            </div>
+
+            <div class="profile-bio">
+              <p>
+                「一時しのぎの緩和ではなく、お身体の悩みを根本から解決し、毎日を軽やかに笑顔で過ごしていただきたい。」その強い想いから、当院を立ち上げました。<br><br>
+                これまで都内の整形外科クリニックおよび大手整体サロンにて15年間で延べ2万回以上の施術実績を重ね、多くの慢性疾患や姿勢の改善に携わってまいりました。<br><br>
+                解剖学と運動生理学に基づいた的確なアプローチと、心地よく心身を解きほぐす施術をお届けします。どこに行っても良くならなかったお悩み、ぜひ一度ご相談ください。
+              </p>
+            </div>
+            
+            <div class="profile-credentials">
+              <h4>TRUST & LICENSE <span>— 確かな専門知識と信頼の証 —</span></h4>
+              <ul class="credentials-list">
+                <li>
+                  <span class="license-tag">国家資格</span>
+                  <strong>柔道整復師</strong> (厚生労働大臣免許)
+                </li>
+                <li>
+                  <span class="license-tag">国際資格</span>
+                  <strong>米国カイロプラクティック協会 (ACA) 正会員</strong>
+                </li>
+                <li>
+                  <span class="license-tag">トレーナー資格</span>
+                  <strong>NASM-PES</strong> (全米スポーツ医学協会認定パフォーマンス向上スペシャリスト)
+                </li>
+                <li>
+                  <span class="license-tag">指導実績</span>
+                  <strong>都内大手美容整体スクール 外部講師</strong>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       Services Section
+       ========================================== -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-title">
+          <span class="en">Services</span>
+          <h2 class="jp">施術内容</h2>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <div class="service-card">
+            <div class="service-img-wrapper">
+              <img src="images/treatment.png" alt="セラピストによる丁寧な背中・背骨の矯正マッサージ施術風景">
+            </div>
+            <div class="service-body">
+              <h3>骨格・骨盤矯正コース</h3>
+              <p>慢性的な肩こりや腰痛、姿勢の乱れの根本原因である「骨格の歪み」を整えます。ボキボキしないソフトな施術で、骨盤を本来の正しい位置へ導き、軽やかな身体へとリセットします。</p>
+              <div class="service-meta">
+                <span class="service-time">60分 / 90分</span>
+                <span class="service-price">¥12,000 〜</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-card">
+            <div class="service-img-wrapper">
+              <img src="images/hero.png" alt="AETHER CLINIC プレミアムオーダーメイド整体">
+            </div>
+            <div class="service-body">
+              <h3>プレミアムオーダーメイド整体</h3>
+              <p>カウンセリングに基づき、お客様の症状に最も適した施術を組み合わせる極上コース。筋肉のトリガーポイント療法、骨格調整、ストレッチを融合させ、全身のバランスを極限まで高めます。</p>
+              <div class="service-meta">
+                <span class="service-time">90分 / 120分</span>
+                <span class="service-price">¥18,000 〜</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-card">
+            <div class="service-img-wrapper">
+              <img src="images/salon.png" alt="AETHER CLINIC 極上ドライヘッド＆自律神経調整">
+            </div>
+            <div class="service-body">
+              <h3>極上ドライヘッド＆自律神経調整</h3>
+              <p>頭皮から首・肩にかけての緊張をじんわりと緩めることで、脳の疲労を解消し、乱れた自律神経の働きを整えます。不眠、眼精疲労、慢性的なストレスでお悩みの方に最適な深睡眠へと導くコースです。</p>
+              <div class="service-meta">
+                <span class="service-time">60分</span>
+                <span class="service-price">¥10,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       Testimonials Section
+       ========================================== -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-title">
+          <span class="en">Voice</span>
+          <h2 class="jp">お客様の声</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Voice 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-avatar">
+              <img src="images/customer1.png" alt="笑顔で座る30代女性のお客様ポートレート">
+            </div>
+            <div class="testimonial-content">
+              <div class="testimonial-meta">
+                <span class="testimonial-tag">慢性的な肩こり・頭痛</span>
+                <h4 class="testimonial-name">A.K 様（34歳・デスクワーク）</h4>
+              </div>
+              <p class="testimonial-text">
+                「長年デスクワークによるひどい肩こりと頭痛に悩まされ、毎週のようにマッサージに通っていましたが改善しませんでした。こちらで骨格の歪みを指摘され、数回の施術で嘘のように肩が軽くなり、頭痛薬を手放すことができました。完全個室なので、心からリラックスして施術を受けられるのが最高のご褒美です。」
+              </p>
+            </div>
+          </div>
+
+          <!-- Voice 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-avatar">
+              <img src="images/customer2.png" alt="スマートカジュアルジャケットを着て微笑む40代男性のお客様">
+            </div>
+            <div class="testimonial-content">
+              <div class="testimonial-meta">
+                <span class="testimonial-tag">腰痛・姿勢改善</span>
+                <h4 class="testimonial-name">T.S 様（42歳・自営業）</h4>
+              </div>
+              <p class="testimonial-text">
+                「立ち仕事が多く、夕方になると腰が抜けそうなほどの痛みに襲われていました。田中先生は痛みの根本的な原因（骨盤の傾きと歩き方の癖）を丁寧に説明してくださり、施術を受けるたびに姿勢が良くなっていくのを実感しました。今では腰の痛みを気にせず快適に仕事をこなせています。」
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       Prices Section
+       ========================================== -->
+    <section id="prices" class="prices">
+      <div class="container">
+        <div class="section-title">
+          <span class="en">Course & Price</span>
+          <h2 class="jp">料金表</h2>
+        </div>
+
+        <div class="prices-table-wrapper">
+          <table class="prices-table">
+            <thead>
+              <tr>
+                <th>コース名</th>
+                <th>概要</th>
+                <th>料金（税込）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="course-name">骨格・骨盤矯正コース (60分)</td>
+                <td class="course-desc">骨盤を中心に姿勢バランスを整え、日常の不調をケアする基本コース。</td>
+                <td class="course-price">¥12,000</td>
+              </tr>
+              <tr>
+                <td class="course-name">骨格・骨盤矯正コース (90分)</td>
+                <td class="course-desc">全身の歪み調整に加え、特に疲労の強い部位へアプローチするロングコース。</td>
+                <td class="course-price">¥16,000</td>
+              </tr>
+              <!-- Highlighted Recommended Course -->
+              <tr class="highlighted">
+                <td class="course-name">プレミアムオーダーメイド整体 (90分)</td>
+                <td class="course-desc">当院一番人気。お悩みに合わせて施術内容をフルカスタマイズします。</td>
+                <td class="course-price">¥18,000</td>
+              </tr>
+              <tr>
+                <td class="course-name">プレミアムオーダーメイド整体 (120分)</td>
+                <td class="course-desc">最高峰 of 全身調整。深い癒やしと全身のコンディショニングを極めます。</td>
+                <td class="course-price">¥24,000</td>
+              </tr>
+              <tr>
+                <td class="course-name">極上ドライヘッド＆自律神経調整 (60分)</td>
+                <td class="course-desc">眼精疲労、睡眠改善、頭重感の解消に特化した極上の快眠ヘッドスパ。</td>
+                <td class="course-price">¥10,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Campaign Area -->
+        <div class="campaign-box">
+          <span class="campaign-tag">初回限定特別オファー</span>
+          <h3 class="campaign-title">まずは極上の技術をご体験ください</h3>
+          <p class="campaign-price">
+            <del>¥12,000</del> ¥5,500 <span class="small">（税込）</span>
+          </p>
+          <p>※骨格・骨盤矯正コース（60分）をご体験いただけます。</p>
+          <p class="campaign-note">毎月先着10名様限定となっておりますので、お早めにご予約ください。</p>
+          
+          <div style="margin-top: 2rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="btn btn-solid btn-line">
+              <span style="display:inline-flex; align-items:center; gap:0.5rem;">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" style="vertical-align:middle;"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738s-12 4.369-12 9.738c0 4.814 4.269 8.846 10.036 9.564.39.084.922.258 1.057.592.12.303.079.778.038 1.082l-.168 1.016c-.05.303-.245 1.187 1.053.648 1.299-.539 7.007-4.127 9.563-7.066 1.948-2.16 3.421-4.707 3.421-7.136z"/></svg>
+                LINEで今すぐ予約する
+              </span>
+            </a>
+            <a href="#contact" class="btn btn-solid">WEBフォームで予約する</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       FAQ Section
+       ========================================== -->
+    <section id="faq" class="faq">
+      <div class="container">
+        <div class="section-title">
+          <span class="en">FAQ</span>
+          <h2 class="jp">よくある質問</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-summary">施術は痛いですか？ボキボキしますか？</summary>
+            <div class="faq-answer">
+              当院の施術は、お身体に無理な負担をかけないソフトな手技を基本としています。ボキボキと音を鳴らすような痛みを伴う骨格矯正は行いませんので、初めての方や痛みに敏感な方でも安心して受けていただけます。施術中に強さの確認を行いますので、ご遠慮なくお申し付けください。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">どのくらいのペースで通うのが理想ですか？</summary>
+            <div class="faq-answer">
+              お身体の状態やお悩みによりますが、慢性的な歪みや痛みを根本改善する初期段階（最初の1〜2ヶ月）は、1週間に1回〜10日に1回程度のペースをおすすめしています。状態が安定してきたら、2週間に1回、1ヶ月に1回とメンテナンスとしての移行をご提案させていただきます。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">どのような服装で行けばいいですか？着替えはありますか？</summary>
+            <div class="faq-answer">
+              動きやすい服装でお越しいただくか、当院でも清潔なお着替え（Tシャツ・スウェットパンツ等）を無料でご用意しておりますので、お仕事帰りやお出かけ前でもそのまま手ぶらでお越しいただけます。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">クレジットカードや電子マネーは使えますか？</summary>
+            <div class="faq-answer">
+              はい、各種クレジットカード（VISA, MasterCard, JCB, American Express等）のほか、主要なQRコード決済（PayPay、LINE Pay等）や交通系電子マネーがご利用いただけます。
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       Access Section
+       ========================================== -->
+    <section id="access" class="access">
+      <div class="container">
+        <div class="section-title">
+          <span class="en">Access</span>
+          <h2 class="jp">アクセス</h2>
+        </div>
+
+        <div class="access-grid">
+          <div class="access-info">
+            <h3 class="access-logo">AETHER <span>CLINIC</span></h3>
+            <div class="access-details">
+              <div class="access-detail-item">
+                <span class="access-label">住所</span>
+                <span class="access-value">〒107-0062 東京都港区南青山3丁目1-1<br>南青山プレミアムビル 2F</span>
+              </div>
+              <div class="access-detail-item">
+                <span class="access-label">営業時間</span>
+                <span class="access-value">10:00 〜 21:00（最終受付 20:00）</span>
+              </div>
+              <div class="access-detail-item">
+                <span class="access-label">定休日</span>
+                <span class="access-value">火曜日・年末年始</span>
+              </div>
+              <div class="access-detail-item">
+                <span class="access-label">最寄り駅</span>
+                <span class="access-value">東京メトロ銀座線「外苑前」駅 1a出口より徒歩3分<br>東京メトロ各線「表参道」駅 A4出口より徒歩7分</span>
+              </div>
+              <div class="access-detail-item">
+                <span class="access-label">駐車場</span>
+                <span class="access-value">ビル併設の提携有料コインパーキングあり（施術時間分の駐車割引あり）</span>
+              </div>
+            </div>
+            <div>
+              <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn">Google Mapsで開く</a>
+            </div>
+          </div>
+
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.3887968567543!2d139.71537137684074!3d35.66869407259163!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c9fa49ab465%3A0x8687f8303867c293!2z44CSMTA3LTAwNjIg5p2x5Lqs6YO95riv5Yy65Y2X6Z2S5bGx77yT5LiB55uu77yR4oiS77yR!5e0!3m2!1sja!2sjp!4v1718683515432!5m2!1sja!2sjp" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="AETHER CLINIC周辺のGoogle Map"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       Contact Form Section
+       ========================================== -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-title">
+          <span class="en">Contact</span>
+          <h2 class="jp">ご予約・お問い合わせ</h2>
+        </div>
+
+        <div class="contact-card">
+          <form action="#" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">お名前<span class="required">必須</span></label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="山田 太郎" required>
+              </div>
+              <div class="form-group">
+                <label for="kana" class="form-label">フリガナ<span class="required">必須</span></label>
+                <input type="text" id="kana" name="kana" class="form-control" placeholder="ヤマダ タロウ" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tel" class="form-label">電話番号<span class="required">必須</span></label>
+                <input type="tel" id="tel" name="tel" class="form-control" placeholder="090-0000-0000" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">メールアドレス<span class="required">必須</span></label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="example@aether.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="menu" class="form-label">ご希望メニュー<span class="required">必須</span></label>
+              <select id="menu" name="menu" class="form-control" required>
+                <option value="" disabled selected>メニューを選択してください</option>
+                <option value="campaign">【初回限定】骨盤矯正コース 60分 ¥5,500</option>
+                <option value="pelvis-60">骨格・骨盤矯正コース 60分 ¥12,000</option>
+                <option value="pelvis-90">骨格・骨盤矯正コース 90分 ¥16,000</option>
+                <option value="premium-90">プレミアムオーダーメイド整体 90分 ¥18,000</option>
+                <option value="premium-120">プレミアムオーダーメイド整体 120分 ¥24,000</option>
+                <option value="head-60">極上ドライヘッド＆自律神経調整 60分 ¥10,000</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">お問い合わせ内容・ご希望の日時など<span class="required">必須</span></label>
+              <textarea id="message" name="message" rows="6" class="form-control" placeholder="ご希望の日時（第3希望まで）や、現在お悩みの症状などをご記入ください。" required></textarea>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn-solid">送信内容を確認する</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+     Footer
+     ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>AETHER <span>CLINIC</span></h3>
+          <p>
+            完全個室のプレミアム空間で、国家資格保持者による高度な施術をお届けするオーダーメイド整体サロン。<br>
+            身体の根本から調律し、本来の健康と輝きを取り戻します。
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Menu Links</h4>
+          <ul>
+            <li><a href="#hero">Top</a></li>
+            <li><a href="#concept">Concept</a></li>
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Voice</a></li>
+            <li><a href="#prices">Prices</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#access">Access</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Information</h4>
+          <p>〒107-0062 東京都港区南青山3-1-1 2F</p>
+          <p>TEL: 03-0000-0000</p>
+          <p>受付時間: 10:00 〜 20:00（火曜定休）</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AETHER CLINIC. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
